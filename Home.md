@@ -1,1 +1,1 @@
-Welcome to the SeriousVote wiki!
+![Logo](http://i.imgur.com/sf3L4Wu.png)
