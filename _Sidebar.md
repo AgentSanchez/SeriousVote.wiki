@@ -1,1 +1,1 @@
-Dailies
+Tutorials
