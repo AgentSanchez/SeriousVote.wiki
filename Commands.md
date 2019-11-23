@@ -7,4 +7,6 @@ This command lets an admin give a player a vote manually
 `/svreload` Permission: `seriousvote.commands.admin.reload`  
 This command reloads the configs, so you don’t have to restart the server every time you change them.  
 `/checkvote` Permission: `seriousvote.commands.admin.check`  
-This command checks the vote record of a player. Need to have a database module enabled.  
+This command checks the vote record of a player. Need to have a database module enabled.
+`/svversion` Permission: `seriousvote.commands.admin.version`  
+This command retrieves version information useful for troubleshooting.
