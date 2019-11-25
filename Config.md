@@ -1,4 +1,7 @@
-Default Config
+# Configuration
+The config was originally designed with a vision of large complex loot tables that would make it easy to swap and re-use rewards. I now realize that for the majority of users, this functionality is not used. I will be soon remaking the config to make it even easier to use. For now this is an explanation of how to set up some basic elements.
+
+### Default Config
 
 ***
 	config:{
