@@ -3,7 +3,7 @@ The config was originally designed with a vision of large complex loot tables th
 
 ## Simple "Set Reward" - One or few prizes with no set reward
 This is the easiest setup of them all. Set random-reward-number to 0. 
-`random-reward-number: 0'
+`random-reward-number: 0`
 
 
 
