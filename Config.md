@@ -66,7 +66,7 @@ vote-reward:{
 ```
 6. **Done!**
 
-## Complex Multi-Table
+## Complex Multi-Table - Many tables Many Headaches
 1. If you've gotten this far and need a more in depth reward system congrats. If you know how to do the previous 2 sections you can do the following pretty simply.
 2. Setup many more rewards, they are reusable in multiple tables. Remember they all need unique names with no spaces.
 3. Make more tables. Add in the rewards as you'd like them and calculate out your chances. Remember they are chances not percentages.
@@ -87,7 +87,7 @@ vote-reward:{
   ]
 }
 ```
-
+5. Add in set rewards if you'd like. **And Done!**
 
 ### Default Config
 
