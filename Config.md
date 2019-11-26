@@ -62,8 +62,32 @@ vote-reward:{
     "command 2", 
     "command 3"
   ]
+}
 ```
 6. **Done!**
+
+## Complex Multi-Table
+1. If you've gotten this far and need a more in depth reward system congrats. If you know how to do the previous 2 sections you can do the following pretty simply.
+2. Setup many more rewards, they are reusable in multiple tables. Remember they all need unique names with no spaces.
+3. Make more tables. Add in the rewards as you'd like them and calculate out your chances. Remember they are chances not percentages.
+4. Add the tables to the _vote-reward: []_ section. The chances here work just the same as for the rewards in the tables.
+```
+vote-reward:{
+  random:
+  [
+    "13", "TableName",
+    "20", "TableName2",
+    "40", "TableName3"
+  ]
+  set:
+  [
+    "command 1", 
+    "command 2", 
+    "command 3"
+  ]
+}
+```
+
 
 ### Default Config
 
