@@ -27,6 +27,16 @@ rewardName:
   ]
 }
 ```
+4. Next take your rewards and add the to the table, _tableName: []_, that you made earlier like so...\
+  a. There is a column of chances, and a column for rewardNames
+  b. The column of chances is used to calculate the chance for something to happen. Think of all the numbers being a quantity of marbles and each reward is a color. For the example below you have 50 marbles of color _rewardName_, and you have 37 marbles of color _rewardName2_. Your total number of marbles is **87**. you have 50 out of 87 chances to get _rewardName_, and 37 out of 87 chances to get "rewardName2".
+```
+TableCommon: 
+[
+  "50", "rewardName",
+  "37", "rewardName2"
+]
+```
 ### Default Config
 
 ***
