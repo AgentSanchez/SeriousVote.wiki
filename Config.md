@@ -11,7 +11,22 @@ This is the easiest setup of them all.
 
 1. Configure the random settings to the amount of random rewards you want.
 2. Make a table under Tables: {} with a name with no spaces it should look like `TableName: []`
-
+3. Go Down to the _Rewards{}_ section and add in some new rewards using the following layout.
+  a. Make sure all quotes are closed
+  b. Make sure all commands are in quotes and separated by commas.
+  c. The display name can have spaces it is what is used for the broadcast system.
+  d. The reward name, _rewardName_ cannot have spaces! 
+```
+rewardName: 
+{
+  name: "This is a display name"
+  rewards: 
+  [
+    "command 1",
+    "command2"
+  ]
+}
+```
 ### Default Config
 
 ***
