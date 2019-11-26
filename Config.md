@@ -93,9 +93,9 @@ vote-reward:{
 `broadcast-message: ""`
 2. **Want only 1 random reward?**
 ```
-  random-rewards-number: -1
+  random-rewards-number: 1
   rewards-min:1
-  rewards-max:3
+  rewards-max:1
 ```
 
 
