@@ -7,9 +7,10 @@ This is the easiest setup of them all.
 2. Clear the random under vote-reward to only show brackets []
 3. Add in the commands you want to run in set:[]
 
+## Simple "Random Rewards" - One set of rewards for one table
 
-
-
+1. Configure the random settings to the amount of random rewards you want.
+2. Make a table under Tables: {} with a name with no spaces it should look like `TableName: []`
 
 ### Default Config
 
