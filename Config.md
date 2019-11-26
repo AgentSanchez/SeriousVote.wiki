@@ -15,7 +15,7 @@ This is the easiest setup of them all.
   a. Make sure all quotes are closed\
   b. Make sure all commands are in quotes and separated by commas.\
   c. The display name can have spaces it is what is used for the broadcast system.\
-  d. The reward name, _rewardName_ cannot have spaces!\
+  d. The reward name, _rewardName_, cannot have spaces!\
 ```
 rewardName: 
 {
