@@ -5,7 +5,17 @@ The config was originally designed with a vision of large complex loot tables th
 This is the easiest setup of them all. 
 1. Set random-reward-number to 0. `random-reward-number: 0`. 
 2. Clear the random under vote-reward to only show brackets []
-3. Add in the commands you want to run in set:[]
+3. Add in the commands you want to run in _set:[]_. Like shown below.
+```
+vote-reward:{
+  random:[]
+  set:
+  [
+    "command 1", 
+    "command 2", 
+    "command 3"
+  ]
+```
 
 ## Simple "Random Rewards" - One set of rewards for one table
 
@@ -37,6 +47,23 @@ TableName:
   "37", "rewardName2"
 ]
 ```
+
+5. Now you can finally go to the top to the _vote-reward: {}__ section and add the _TableName_ table to your config like so. Since you only have one table simply put a one before the _TableName_ and you are set to go.\
+  a. You can also add commands into _set: []_ if you'd like specific commands run for every vote.
+```
+vote-reward:{
+  random:
+  [
+    "1", "TableName"
+  ]
+  set:
+  [
+    "command 1", 
+    "command 2", 
+    "command 3"
+  ]
+```
+
 ### Default Config
 
 ***
