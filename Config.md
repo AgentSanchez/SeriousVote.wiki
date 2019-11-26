@@ -91,7 +91,7 @@ vote-reward:{
 
 1. **Want no message to be displayed?**\
 `broadcast-message: ""`
-2. **Want only 1 random reward?**\
+2. **Want only 1 random reward?**
 ```
   random-rewards-number: -1
   rewards-min:1
