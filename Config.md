@@ -63,6 +63,7 @@ vote-reward:{
     "command 3"
   ]
 ```
+6. **Done!**
 
 ### Default Config
 
