@@ -89,6 +89,18 @@ vote-reward:{
 ```
 5. Add in set rewards if you'd like. **And Done!**
 
+1. **Want no message to be displayed?**\
+`broadcast-message: ""`
+2. **Want only 1 random reward?**\
+```
+  random-rewards-number: -1
+  rewards-min:1
+  rewards-max:3
+```
+
+
+
+
 ### Default Config
 
 ***
