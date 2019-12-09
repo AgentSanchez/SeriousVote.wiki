@@ -9,6 +9,6 @@ This command reloads the configs, so you don’t have to restart the server ever
 `/checkvote` Permission: `seriousvote.commands.admin.check`  
 This command checks the vote record of a player. Need to have a database module enabled.
 `/svversion` Permission: `seriousvote.commands.admin.version`  
-This command retrieves version information useful for troubleshooting.
-`/svresetall` Permission: `seriousvote.commands.admin.resetallvotes`
+This command retrieves version information useful for troubleshooting.   
+`/svresetall` Permission: `seriousvote.commands.admin.resetallvotes`  
 This command resets all player votes to 0. Sprees remain intact
