@@ -104,6 +104,7 @@ vote-reward:{
 ### Default Config
 
 ***
+```javascript
 config:{
   config-version: "4.0"
   debug-mode: false
@@ -341,4 +342,4 @@ config:{
 
   }
 }
-***
+```
