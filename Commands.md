@@ -14,5 +14,5 @@ This command retrieves version information useful for troubleshooting.
 This command resets all player votes to 0. Sprees remain intact
 `svmigratefromonline` Permission: `seriousvote.commands.admin.super.migratefromonline`   
 This command is only to be used if you are running in offline mode!!! It will turn all UUIDs into usernames.    
-`svswapid` Permission: `seriousvote.commands.admin.changeplayerid`
+`/svswapid` Permission: `seriousvote.commands.admin.changeplayerid`
 This command is used to change a player's ID in the system. Whether that be name-to-name, id-to-name, name-to-id, or id-to-id.
