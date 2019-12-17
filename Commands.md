@@ -22,5 +22,7 @@ This command resets all player votes to 0. Sprees remain intact
 This command is only to be used if you are running in offline mode!!! It will turn all UUIDs into usernames.  
      
 `/svswapid` Permission: `seriousvote.commands.admin.changeplayerid`
-This command is used to change a player's ID in the system. Whether that be name-to-name, id-to-name, name-to-id, or id-to-id.   
-   
+This command is used to change a player's ID in the system. Whether that be name-to-name, id-to-name, name-to-id, or id-to-id.  
+
+`/svdumpsql` Permission: `seriousvote.commands.admin.dumpsql`   
+ This command is used to dump all the player data from an sql database into a csv file in the config folder. It also prints some information.
