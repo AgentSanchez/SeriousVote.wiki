@@ -26,3 +26,6 @@ This command is used to change a player's ID in the system. Whether that be name
 
 `/svdumpsql` Permission: `seriousvote.commands.admin.dumpsql`   
  This command is used to dump all the player data from an sql database into a csv file in the config folder. It also prints some information.
+
+`/svdebug` Permission: `seriousvote.commands.admin.debug`   
+This command enables debug mode, see all the messages.
