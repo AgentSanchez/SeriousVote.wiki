@@ -1,7 +1,7 @@
 # Configuration
 The config was originally designed with a vision of large complex loot tables that would make it easy to swap and re-use rewards. I now realize that for the majority of users, this functionality is not used. I will be soon remaking the config to make it even easier to use. For now this is an explanation of how to set up some basic elements.
 
-## Simple "Set Reward" - One or few prizes with no set reward
+## Simple "Set Reward" - One or few prizes with no random reward
 This is the easiest setup of them all. 
 1. Set random-reward-number to 0. `random-reward-number: 0`. 
 2. Clear the random under vote-reward to only show brackets []
