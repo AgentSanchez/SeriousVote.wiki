@@ -37,4 +37,4 @@ If you get no output at all, it means your network configuration is incorrect! T
 2. Make sure you have a closing quote/parentheses/brace for every quote/parentheses/brace you place down. Make sure you have commas between items in a list. Etc..
 3. It's a big config I know, I'll be working on improving it's ease of use. Look at the config guide for help on where to start.
 
-If you require any help because you are not receiving rewards, these will be the first steps I will make you go through, and I will ask you for confirmation that you have done them. So start here and don't try to get a shortcut. [Discord](https://discord.gg/wH6r8Vm) |
+If you require any help because you are not receiving rewards, these will be the first steps I will make you go through, and I will ask you for confirmation that you have done them. So start here and don't try to get a shortcut. [Discord](https://discord.gg/wH6r8Vm)
