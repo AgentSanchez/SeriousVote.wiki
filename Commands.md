@@ -25,7 +25,10 @@ This command is only to be used if you are running in offline mode!!! It will tu
 This command is used to change a player's ID in the system. Whether that be name-to-name, id-to-name, name-to-id, or id-to-id.  
 
 `/svdumpsql` Permission: `seriousvote.commands.admin.dumpsql`   
- This command is used to dump all the player data from an sql database into a csv file in the config folder. It also prints some information.
+ This command is used to dump all the player data from an sql database into a csv file in the config folder. It also prints some information.      
 
 `/svdebug` Permission: `seriousvote.commands.admin.debug`   
-This command enables debug mode, see all the messages.
+This command enables debug mode, see all the messages.      
+
+`/setvote` Permission: `seriousvote.commands.admin.setplayervotes`   
+This command sets the total votes of a player to a given number. It uses 3 arguments: username, quantity, true/false if you want this to apply to the offline cached votes.     
