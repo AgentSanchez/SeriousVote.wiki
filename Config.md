@@ -4,7 +4,8 @@ The config was originally designed with a vision of large complex loot tables th
 There are 3 main variables you can use in your broadcasts / commands   
    
 - `{player}` - This is the player who cast the vote
-- `{rewards}` - This is the list of random reward names that were collected for the player. It is printed out as a list _i.e_ `item A, item B and Item C`
+- `{rewards}` - This is the list of random reward names that were collected for the player. 
+  - It is printed out as a list _i.e_ `item A, item B and Item C`
 - `{vote-service}` - This is the voting site the vote came from. This is the name sent by the service, I don't have control over what it says.
    
 ## Simple "Set Reward" - One or few prizes with no random reward
